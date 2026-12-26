@@ -58,6 +58,10 @@
     "info": {
       "lastMatches": [
         [
+          2,
+          "2088006"
+        ],
+        [
           1,
           "1117237"
         ],
@@ -72,25 +76,21 @@
         [
           1,
           "1769137"
-        ],
-        [
-          2,
-          "315881"
         ]
       ],
-      "gamesPlayed": 12,
+      "gamesPlayed": 13,
       "gamesPlayedPlayoff": 5,
       "wins": 6,
       "ties": 1,
-      "losses": 5,
+      "losses": 6,
       "goals": 20,
-      "goalsAgainst": 18,
+      "goalsAgainst": 21,
       "promotions": 0,
       "relegations": 0,
-      "wstreak": 1,
-      "unbeatenstreak": 2,
-      "skillRating": 1506,
-      "leagueAppearances": 7,
+      "wstreak": 0,
+      "unbeatenstreak": 0,
+      "skillRating": 1478,
+      "leagueAppearances": 8,
       "bestDivision": 6,
       "bestFinishGroup": 5,
       "currentDivision": 12,
